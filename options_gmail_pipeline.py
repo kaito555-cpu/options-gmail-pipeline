@@ -89,13 +89,20 @@ def cboe_ticker(ticker: str) -> str:
     t=ticker.strip().upper()
     return f"_{t}" if t in INDEX_TICKERS else t
 
+BROWSER_HEADERS={
+    "User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "Accept":"application/json, text/plain, */*",
+    "Accept-Language":"en-US,en;q=0.9",
+    "Referer":"https://www.cboe.com/",
+}
+
 def fetch_json(url: str, timeout=30):
-    req=urllib.request.Request(url, headers={"User-Agent":"Mozilla/5.0 options-pipeline/1.0"})
+    req=urllib.request.Request(url, headers=BROWSER_HEADERS)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 def fetch_text(url: str, timeout=30):
-    req=urllib.request.Request(url, headers={"User-Agent":"Mozilla/5.0 options-pipeline/1.0"})
+    req=urllib.request.Request(url, headers=BROWSER_HEADERS)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read().decode("utf-8", errors="replace")
 
