@@ -34,7 +34,10 @@ except Exception:  # pragma: no cover
     UnivariateSpline=None
 
 BASE_DIR = Path(__file__).resolve().parent
-RISK_FREE_RATE = float(os.environ.get("RISK_FREE_RATE", "0.043"))
+try:
+    RISK_FREE_RATE = float(os.environ.get("RISK_FREE_RATE") or "0.043")
+except ValueError:
+    RISK_FREE_RATE = 0.043
 OCC_RE = re.compile(r"^([A-Z0-9]+?)(\d{6})([CP])(\d{8})$")
 INDEX_TICKERS = {"SPX","VIX","NDX","RUT","DJX","XSP"}
 SNAPSHOT_DIR = BASE_DIR / "data" / "snapshots"
