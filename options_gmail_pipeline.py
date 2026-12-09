@@ -612,7 +612,27 @@ def gemini_enhance_html(fallback_html, data_json):
         return fallback_html
 
 # ---------------- Gmail delivery ----------------
+def send_via_resend(subject, html, to):
+    key=os.environ.get("RESEND_API_KEY")
+    if not key or not to: return False
+    payload=json.dumps({"from":os.environ.get("RESEND_FROM","Options Report <onboarding@resend.dev>"),
+                        "to":[to],"subject":subject,"html":html}).encode()
+    req=urllib.request.Request("https://api.resend.com/emails", data=payload,
+        headers={"Authorization":f"Bearer {key}","Content-Type":"application/json","User-Agent":"Mozilla/5.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            print(f"[INFO] Sent via Resend to {to}: {resp.read().decode()[:120]}")
+        return True
+    except Exception as e:
+        print(f"[WARN] Resend send failed: {e}", file=sys.stderr)
+        return False
+
 def send_gmail(subject, html):
+    # Preferred path: Resend API (no Gmail app password needed)
+    recipient=os.environ.get("RECIPIENT_EMAIL") or os.environ.get("GMAIL_ADDRESS")
+    if os.environ.get("RESEND_API_KEY") and recipient:
+        if send_via_resend(subject, html, recipient):
+            return True
     import smtplib
     from email.mime.text import MIMEText
     from email.mime.multipart import MIMEMultipart
