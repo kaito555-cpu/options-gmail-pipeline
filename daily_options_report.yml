@@ -1,0 +1,60 @@
+name: Daily Options Report
+
+on:
+  schedule:
+    # UTCで4本。Python側が America/New_York の窓 (09:45-10:25 / 17:15-17:55 ET)
+    # 以外を exit(0) するため、夏時間/冬時間を自動吸収して実質1日2回配信になる。
+    - cron: "0 14 * * 1-5"
+    - cron: "0 15 * * 1-5"
+    - cron: "30 21 * * 1-5"
+    - cron: "30 22 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      tickers:
+        description: "上書き銘柄 (カンマ区切り。空欄なら watchlist.json を使用)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-options-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run pipeline
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          RISK_FREE_RATE: ${{ secrets.RISK_FREE_RATE }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ -n "${{ inputs.tickers }}" ]; then
+            python options_gmail_pipeline.py --manual --tickers="${{ inputs.tickers }}"
+          else
+            python options_gmail_pipeline.py
+          fi
+
+      - name: Commit snapshots & prediction logs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots data/logs latest_summary.json latest_report.html 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "data: snapshot & predictions $(date -u +%F)"
+          git push || true

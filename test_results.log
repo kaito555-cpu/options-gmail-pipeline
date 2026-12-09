@@ -1,0 +1,37 @@
+[SKIP] FAKE_ANT: 取得不可（未上場/ティッカー要確認）: no data / not listed
+PASS 1 gamma_flip=100.00 in [78,122]
+PASS 2 genuine flow score=100 rank=S reasons=['+10 大口', '+10 方向鮮明', '+15 翌日定着']
+PASS 3 fake flow score=0 rank=C reasons=['+10 大口', '-40 両建て/ボックス裁定疑', '-25 当日決済/クロス疑', '-20 Deep ITM', '-10 中値約定']
+PASS 4 RND total=100.0% method=BL_SPLINE p16=95.96 med=100.0 p84=104.2 in_range=98.09%
+[OK] NVDA spot=100.0 rank=B score=50
+[OK] SPY spot=100.0 rank=B score=50
+PASS 5 fake ticker skipped, others completed, HTML OK. results=['NVDA'] errors=['FAKE_ANT: 取得不可（未上場/ティッカー要確認）: no data / not listed']
+[OK] NVDA spot=100.0 rank=B score=50
+[OK] SPY spot=100.0 rank=A score=80
+PASS 6 scan promotion: SPY promoted (score>=70) promoted=['SPY']
+ALL 6 TESTS PASSED
+{
+  "total": 2,
+  "evaluated": 2,
+  "pending": 0,
+  "no_price": 0,
+  "in_range_hits": 1,
+  "wall_bounce_hits": 1,
+  "wall_checks": 2,
+  "brier_sum": 0.5648000000000001,
+  "brier_n": 2,
+  "range_hit_rate_pct": 50.0,
+  "wall_bounce_rate_pct": 50.0,
+  "brier_score": 0.2824,
+  "by_rank": {
+    "C": {
+      "n": 1,
+      "range_hit_rate_pct": 0.0
+    },
+    "S": {
+      "n": 1,
+      "range_hit_rate_pct": 100.0
+    }
+  },
+  "rank_SA_vs_C_gap_pct": 100.0
+}
