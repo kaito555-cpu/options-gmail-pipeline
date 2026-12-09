@@ -1,20 +1,20 @@
 {
-  "edition": "手動実行版",
+  "edition": "引け後確定・スイング版",
   "results": [
     {
       "ticker": "HYG",
-      "spot": 76.21,
-      "gamma_flip": 77.52,
+      "spot": 76.41,
+      "gamma_flip": 77.17,
       "regime": "NEGATIVE_GEX",
-      "net_gex_m": -3635.174,
-      "adj_gex_m": -3479.35,
-      "net_dex_m": 15195.872,
-      "net_vex_m": 1248.687,
-      "net_cex_m": -180.424,
+      "net_gex_m": -3204.343,
+      "adj_gex_m": -3383.103,
+      "net_dex_m": 14171.467,
+      "net_vex_m": 1455.329,
+      "net_cex_m": -222.079,
       "gex_sign_divergence": false,
       "buckets": {
         "ultra_short_0_3d": {
-          "net_gex_m": -411.79,
+          "net_gex_m": -545.945,
           "call_wall": 77.0,
           "put_wall": 76.0,
           "top_exp": "2026-12-11"
@@ -26,13 +26,13 @@
           "top_exp": null
         },
         "monthly_8_35d": {
-          "net_gex_m": -1989.875,
+          "net_gex_m": -1561.727,
           "call_wall": 78.0,
           "put_wall": 76.0,
           "top_exp": "2026-12-18"
         },
         "far_36d_plus": {
-          "net_gex_m": -1233.508,
+          "net_gex_m": -1096.671,
           "call_wall": 78.0,
           "put_wall": 76.0,
           "top_exp": "2027-01-15"
@@ -41,137 +41,59 @@
       "swing_call_wall": 78.0,
       "swing_put_wall": 76.0,
       "primary_target_exp": "2026-12-18",
-      "skew_25d_pct": -24.79,
-      "term_ratio": 1.505,
+      "skew_25d_pct": -55.22,
+      "term_ratio": 1.095,
       "term_note": "イベント前・パニック警戒（バックワーデーション）",
-      "short_vol_ratio_pct": 46.65,
+      "short_vol_ratio_pct": 46.73,
       "squeeze_risk": false,
       "flows": [
         {
-          "option": "HYG270319P00076000",
-          "exp": "2027-03-19",
-          "type": "P",
-          "strike": 76.0,
-          "vol": 35087,
-          "oi": 76518,
-          "score": 70,
-          "rank": "A",
-          "reasons": [
-            "+10 大口",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 3508700.0,
-          "cust_buy_score": 0.279,
-          "delta": -0.298,
-          "is_box": false
-        },
-        {
-          "option": "HYG270416C00077000",
-          "exp": "2027-04-16",
+          "option": "HYG261218C00077000",
+          "exp": "2026-12-18",
           "type": "C",
           "strike": 77.0,
-          "vol": 34000,
-          "oi": 11,
-          "score": 65,
-          "rank": "B",
-          "reasons": [
-            "+10 大口",
-            "+10 方向鮮明",
-            "-15 スプレッド過大",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 3026000.0,
-          "cust_buy_score": -0.65,
-          "delta": 0.551,
-          "is_box": false
-        },
-        {
-          "option": "HYG270617P00073000",
-          "exp": "2027-06-17",
-          "type": "P",
-          "strike": 73.0,
-          "vol": 40910,
-          "oi": 94442,
-          "score": 65,
-          "rank": "B",
-          "reasons": [
-            "+10 大口",
-            "+10 方向鮮明",
-            "-15 スプレッド過大",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 4438735.0,
-          "cust_buy_score": -0.536,
-          "delta": -0.161,
-          "is_box": false
-        },
-        {
-          "option": "HYG270319P00072000",
-          "exp": "2027-03-19",
-          "type": "P",
-          "strike": 72.0,
-          "vol": 20001,
-          "oi": 31277,
-          "score": 55,
-          "rank": "B",
-          "reasons": [
-            "+10 方向鮮明",
-            "-15 スプレッド過大",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 2320116.0,
-          "cust_buy_score": -0.506,
-          "delta": -0.13,
-          "is_box": false
-        },
-        {
-          "option": "HYG270820P00075000",
-          "exp": "2027-08-20",
-          "type": "P",
-          "strike": 75.0,
-          "vol": 20004,
-          "oi": 13418,
-          "score": 45,
+          "vol": 249245,
+          "oi": 111611,
+          "score": 35,
           "rank": "C",
           "reasons": [
-            "+10 大口",
             "-15 スプレッド過大",
             "-10 中値約定",
             "-5 初回未検証"
           ],
-          "premium_usd": 3410682.0,
-          "cust_buy_score": -0.036,
-          "delta": -0.215,
+          "premium_usd": 996980.0,
+          "cust_buy_score": 0.0,
+          "delta": 0.186,
           "is_box": false
         }
       ],
-      "ticker_conviction_score": 70,
-      "ticker_rank": "A",
-      "verdict": "ブレイク/スクイーズ待ち",
+      "ticker_conviction_score": 35,
+      "ticker_rank": "C",
+      "verdict": "見送り(ダマシ/乖離)",
       "direction": "上",
       "rnd_method": "LOGNORMAL_FALLBACK",
-      "rnd_p16": 75.62,
-      "rnd_median": 76.29,
-      "rnd_p84": 76.96,
-      "prob_below_put_wall_pct": 33.39,
-      "prob_in_range_pct": 66.02,
-      "prob_above_call_wall_pct": 0.59,
+      "rnd_p16": 75.92,
+      "rnd_median": 76.49,
+      "rnd_p84": 77.06,
+      "prob_below_put_wall_pct": 19.76,
+      "prob_in_range_pct": 79.77,
+      "prob_above_call_wall_pct": 0.46,
       "prob_total_pct": 100.0
     },
     {
       "ticker": "SOXX",
-      "spot": 130.9,
-      "gamma_flip": 151.24,
+      "spot": 136.9,
+      "gamma_flip": 149.78,
       "regime": "NEGATIVE_GEX",
-      "net_gex_m": -75.443,
-      "adj_gex_m": -75.158,
-      "net_dex_m": 9402.243,
-      "net_vex_m": 21.414,
-      "net_cex_m": -51.219,
+      "net_gex_m": -47.868,
+      "adj_gex_m": -48.725,
+      "net_dex_m": 9943.285,
+      "net_vex_m": 31.578,
+      "net_cex_m": -67.411,
       "gex_sign_divergence": false,
       "buckets": {
         "ultra_short_0_3d": {
-          "net_gex_m": -7.627,
+          "net_gex_m": -3.441,
           "call_wall": 135.0,
           "put_wall": 134.0,
           "top_exp": "2026-12-11"
@@ -183,13 +105,13 @@
           "top_exp": null
         },
         "monthly_8_35d": {
-          "net_gex_m": -7.85,
+          "net_gex_m": 9.924,
           "call_wall": 145.0,
           "put_wall": 125.0,
           "top_exp": "2026-12-18"
         },
         "far_36d_plus": {
-          "net_gex_m": -59.966,
+          "net_gex_m": -54.351,
           "call_wall": 176.67,
           "put_wall": 110.0,
           "top_exp": "2027-01-15"
@@ -198,115 +120,137 @@
       "swing_call_wall": 145.0,
       "swing_put_wall": 120.0,
       "primary_target_exp": "2026-12-18",
-      "skew_25d_pct": 5.59,
-      "term_ratio": 1.506,
+      "skew_25d_pct": 22.38,
+      "term_ratio": 1.883,
       "term_note": "イベント前・パニック警戒（バックワーデーション）",
-      "short_vol_ratio_pct": 45.18,
+      "short_vol_ratio_pct": 25.07,
       "squeeze_risk": false,
       "flows": [
         {
-          "option": "SOXX281215C00135000",
-          "exp": "2028-12-15",
+          "option": "SOXX270115P00125000",
+          "exp": "2027-01-15",
+          "type": "P",
+          "strike": 125.0,
+          "vol": 7176,
+          "oi": 13736,
+          "score": 80,
+          "rank": "A",
+          "reasons": [
+            "+10 大口",
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 3946800.0,
+          "cust_buy_score": 0.65,
+          "delta": -0.273,
+          "is_box": false
+        },
+        {
+          "option": "SOXX270115C00135000",
+          "exp": "2027-01-15",
           "type": "C",
           "strike": 135.0,
-          "vol": 1200,
-          "oi": 34,
-          "score": 60,
+          "vol": 2464,
+          "oi": 5371,
+          "score": 70,
+          "rank": "A",
+          "reasons": [
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 2402400.0,
+          "cust_buy_score": -0.65,
+          "delta": 0.576,
+          "is_box": false
+        },
+        {
+          "option": "SOXX261224C00139000",
+          "exp": "2026-12-24",
+          "type": "C",
+          "strike": 139.0,
+          "vol": 15125,
+          "oi": 53,
+          "score": 55,
           "rank": "B",
           "reasons": [
             "+10 大口",
-            "-10 中値約定",
+            "-15 スプレッド過大",
             "-5 初回未検証"
           ],
-          "premium_usd": 4380000.0,
-          "cust_buy_score": -0.052,
-          "delta": 0.661,
+          "premium_usd": 7335625.0,
+          "cust_buy_score": 0.22,
+          "delta": 0.482,
           "is_box": false
         },
         {
-          "option": "SOXX270917P00131670",
-          "exp": "2027-09-17",
-          "type": "P",
-          "strike": 131.67,
-          "vol": 900,
-          "oi": 87,
-          "score": 50,
-          "rank": "B",
-          "reasons": [
-            "-10 中値約定",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 1858500.0,
-          "cust_buy_score": -0.191,
-          "delta": -0.39,
-          "is_box": false
-        },
-        {
-          "option": "SOXX280121C00116670",
+          "option": "SOXX280121P00065000",
           "exp": "2028-01-21",
-          "type": "C",
-          "strike": 116.67,
-          "vol": 172,
-          "oi": 106,
-          "score": 50,
+          "type": "P",
+          "strike": 65.0,
+          "vol": 3400,
+          "oi": 62,
+          "score": 55,
           "rank": "B",
           "reasons": [
-            "-10 中値約定",
+            "+10 方向鮮明",
+            "-15 スプレッド過大",
             "-5 初回未検証"
           ],
-          "premium_usd": 616620.0,
-          "cust_buy_score": -0.045,
-          "delta": 0.717,
+          "premium_usd": 586500.0,
+          "cust_buy_score": 0.65,
+          "delta": -0.042,
           "is_box": false
         },
         {
-          "option": "SOXX290119P00100000",
-          "exp": "2029-01-19",
+          "option": "SOXX261224P00120000",
+          "exp": "2026-12-24",
           "type": "P",
-          "strike": 100.0,
-          "vol": 802,
-          "oi": 217,
-          "score": 50,
-          "rank": "B",
+          "strike": 120.0,
+          "vol": 13371,
+          "oi": 3496,
+          "score": 45,
+          "rank": "C",
           "reasons": [
+            "+10 大口",
+            "-15 スプレッド過大",
             "-10 中値約定",
             "-5 初回未検証"
           ],
-          "premium_usd": 1215030.0,
-          "cust_buy_score": -0.125,
-          "delta": -0.195,
+          "premium_usd": 3309322.5,
+          "cust_buy_score": 0.083,
+          "delta": -0.169,
           "is_box": false
         }
       ],
-      "ticker_conviction_score": 60,
-      "ticker_rank": "B",
-      "verdict": "様子見(小ロット)",
+      "ticker_conviction_score": 80,
+      "ticker_rank": "A",
+      "verdict": "ブレイク/スクイーズ待ち",
       "direction": "上",
       "rnd_method": "BL_SPLINE",
-      "rnd_p16": 127.12,
-      "rnd_median": 134.18,
-      "rnd_p84": 141.47,
-      "prob_below_put_wall_pct": 7.58,
-      "prob_in_range_pct": 83.26,
-      "prob_above_call_wall_pct": 9.16,
+      "rnd_p16": 125.67,
+      "rnd_median": 134.63,
+      "rnd_p84": 143.67,
+      "prob_below_put_wall_pct": 4.77,
+      "prob_in_range_pct": 81.56,
+      "prob_above_call_wall_pct": 13.66,
       "prob_total_pct": 100.0
     },
     {
       "ticker": "SOXL",
-      "spot": 32.5,
-      "gamma_flip": null,
-      "regime": "UNKNOWN",
-      "net_gex_m": -2.728,
-      "adj_gex_m": -3.479,
-      "net_dex_m": 2228.493,
-      "net_vex_m": 2.723,
-      "net_cex_m": -18.636,
+      "spot": 37.07,
+      "gamma_flip": 35.05,
+      "regime": "POSITIVE_GEX",
+      "net_gex_m": 3.749,
+      "adj_gex_m": 0.883,
+      "net_dex_m": 2676.676,
+      "net_vex_m": 3.889,
+      "net_cex_m": -31.634,
       "gex_sign_divergence": false,
       "buckets": {
         "ultra_short_0_3d": {
-          "net_gex_m": -1.353,
+          "net_gex_m": 1.904,
           "call_wall": 40.0,
-          "put_wall": 25.0,
+          "put_wall": 30.0,
           "top_exp": "2026-12-11"
         },
         "weekly_4_7d": {
@@ -316,130 +260,130 @@
           "top_exp": null
         },
         "monthly_8_35d": {
-          "net_gex_m": -0.718,
+          "net_gex_m": 1.536,
           "call_wall": 40.0,
           "put_wall": 30.0,
           "top_exp": "2026-12-18"
         },
         "far_36d_plus": {
-          "net_gex_m": -0.657,
+          "net_gex_m": 0.309,
           "call_wall": 100.0,
           "put_wall": 25.0,
           "top_exp": "2027-01-15"
         }
       },
       "swing_call_wall": 40.0,
-      "swing_put_wall": 25.0,
+      "swing_put_wall": 30.0,
       "primary_target_exp": "2026-12-18",
-      "skew_25d_pct": 24.13,
+      "skew_25d_pct": 43.48,
       "term_ratio": 1.52,
       "term_note": "イベント前・パニック警戒（バックワーデーション）",
-      "short_vol_ratio_pct": 51.26,
+      "short_vol_ratio_pct": 49.62,
       "squeeze_risk": false,
       "flows": [
         {
-          "option": "SOXL261211C00033000",
-          "exp": "2026-12-11",
-          "type": "C",
-          "strike": 33.0,
-          "vol": 10288,
-          "oi": 2104,
-          "score": 70,
+          "option": "SOXL290119P00200000",
+          "exp": "2029-01-19",
+          "type": "P",
+          "strike": 200.0,
+          "vol": 784,
+          "oi": 447,
+          "score": 80,
           "rank": "A",
-          "reasons": [
-            "+10 方向鮮明",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 2952656.0,
-          "cust_buy_score": 0.542,
-          "delta": 0.507,
-          "is_box": false
-        },
-        {
-          "option": "SOXL261211C00034000",
-          "exp": "2026-12-11",
-          "type": "C",
-          "strike": 34.0,
-          "vol": 4120,
-          "oi": 2402,
-          "score": 70,
-          "rank": "A",
-          "reasons": [
-            "+10 方向鮮明",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 970260.0,
-          "cust_buy_score": 0.65,
-          "delta": 0.44,
-          "is_box": false
-        },
-        {
-          "option": "SOXL261218C00040000",
-          "exp": "2026-12-18",
-          "type": "C",
-          "strike": 40.0,
-          "vol": 22927,
-          "oi": 7315,
-          "score": 60,
-          "rank": "B",
           "reasons": [
             "+10 大口",
-            "-10 中値約定",
+            "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 4401984.0,
-          "cust_buy_score": 0.0,
-          "delta": 0.306,
+          "premium_usd": 13132000.0,
+          "cust_buy_score": 0.65,
+          "delta": -0.505,
           "is_box": false
         },
         {
-          "option": "SOXL261211P00032000",
-          "exp": "2026-12-11",
-          "type": "P",
-          "strike": 32.0,
-          "vol": 3655,
-          "oi": 2860,
-          "score": 50,
-          "rank": "B",
-          "reasons": [
-            "-10 中値約定",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 988677.5,
-          "cust_buy_score": -0.043,
-          "delta": -0.429,
-          "is_box": false
-        },
-        {
-          "option": "SOXL261211C00035000",
+          "option": "SOXL261211C00036000",
           "exp": "2026-12-11",
           "type": "C",
-          "strike": 35.0,
-          "vol": 11626,
-          "oi": 5138,
-          "score": 50,
-          "rank": "B",
+          "strike": 36.0,
+          "vol": 6919,
+          "oi": 2392,
+          "score": 70,
+          "rank": "A",
           "reasons": [
-            "-10 中値約定",
+            "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 2342639.0,
-          "cust_buy_score": -0.177,
-          "delta": 0.379,
+          "premium_usd": 1885427.5,
+          "cust_buy_score": 0.65,
+          "delta": 0.598,
+          "is_box": false
+        },
+        {
+          "option": "SOXL261211C00037000",
+          "exp": "2026-12-11",
+          "type": "C",
+          "strike": 37.0,
+          "vol": 6674,
+          "oi": 2056,
+          "score": 70,
+          "rank": "A",
+          "reasons": [
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 1451595.0,
+          "cust_buy_score": 0.65,
+          "delta": 0.542,
+          "is_box": false
+        },
+        {
+          "option": "SOXL261211C00038000",
+          "exp": "2026-12-11",
+          "type": "C",
+          "strike": 38.0,
+          "vol": 4722,
+          "oi": 3812,
+          "score": 70,
+          "rank": "A",
+          "reasons": [
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 857043.0,
+          "cust_buy_score": 0.65,
+          "delta": 0.486,
+          "is_box": false
+        },
+        {
+          "option": "SOXL290119P00100000",
+          "exp": "2029-01-19",
+          "type": "P",
+          "strike": 100.0,
+          "vol": 1054,
+          "oi": 2698,
+          "score": 70,
+          "rank": "A",
+          "reasons": [
+            "+10 大口",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 7852300.0,
+          "cust_buy_score": 0.398,
+          "delta": -0.352,
           "is_box": false
         }
       ],
-      "ticker_conviction_score": 70,
+      "ticker_conviction_score": 80,
       "ticker_rank": "A",
-      "verdict": "様子見(小ロット)",
+      "verdict": "押し目/レンジ攻め可",
       "direction": "上",
       "rnd_method": "BL_SPLINE",
-      "rnd_p16": 27.51,
-      "rnd_median": 37.22,
-      "rnd_p84": 41.03,
-      "prob_below_put_wall_pct": 10.5,
-      "prob_in_range_pct": 48.94,
-      "prob_above_call_wall_pct": 40.56,
+      "rnd_p16": 29.91,
+      "rnd_median": 37.62,
+      "rnd_p84": 43.2,
+      "prob_below_put_wall_pct": 16.97,
+      "prob_in_range_pct": 54.0,
+      "prob_above_call_wall_pct": 29.03,
       "prob_total_pct": 100.0
     },
     {
@@ -485,7 +429,7 @@
       "skew_25d_pct": -30.87,
       "term_ratio": 1.35,
       "term_note": "イベント前・パニック警戒（バックワーデーション）",
-      "short_vol_ratio_pct": 25.23,
+      "short_vol_ratio_pct": 26.09,
       "squeeze_risk": false,
       "flows": [
         {
@@ -558,57 +502,57 @@
     },
     {
       "ticker": "NVDA",
-      "spot": 130.24,
-      "gamma_flip": 145.23,
+      "spot": 133.68,
+      "gamma_flip": 143.58,
       "regime": "NEGATIVE_GEX",
-      "net_gex_m": -135.939,
-      "adj_gex_m": -168.385,
-      "net_dex_m": 77689.816,
-      "net_vex_m": 260.357,
-      "net_cex_m": -499.764,
+      "net_gex_m": -28.293,
+      "adj_gex_m": -79.573,
+      "net_dex_m": 82294.598,
+      "net_vex_m": 290.038,
+      "net_cex_m": -551.547,
       "gex_sign_divergence": false,
       "buckets": {
         "ultra_short_0_3d": {
-          "net_gex_m": 29.684,
+          "net_gex_m": 88.657,
           "call_wall": 140.0,
           "put_wall": 125.0,
           "top_exp": "2026-12-11"
         },
         "weekly_4_7d": {
-          "net_gex_m": 3.881,
-          "call_wall": 135.0,
+          "net_gex_m": 6.11,
+          "call_wall": 150.0,
           "put_wall": 125.0,
           "top_exp": "2026-12-14"
         },
         "monthly_8_35d": {
-          "net_gex_m": -45.964,
+          "net_gex_m": -30.434,
           "call_wall": 170.0,
           "put_wall": 120.0,
           "top_exp": "2026-12-18"
         },
         "far_36d_plus": {
-          "net_gex_m": -123.54,
+          "net_gex_m": -92.626,
           "call_wall": 200.0,
           "put_wall": 120.0,
           "top_exp": "2027-01-15"
         }
       },
-      "swing_call_wall": 141.0,
+      "swing_call_wall": 140.0,
       "swing_put_wall": 120.0,
       "primary_target_exp": "2026-12-18",
-      "skew_25d_pct": 11.99,
-      "term_ratio": 1.374,
+      "skew_25d_pct": 10.21,
+      "term_ratio": 4.348,
       "term_note": "イベント前・パニック警戒（バックワーデーション）",
-      "short_vol_ratio_pct": 31.47,
+      "short_vol_ratio_pct": 22.56,
       "squeeze_risk": false,
       "flows": [
         {
-          "option": "NVDA261209P00125000",
+          "option": "NVDA261209P00131000",
           "exp": "2026-12-09",
           "type": "P",
-          "strike": 125.0,
-          "vol": 36510,
-          "oi": 6271,
+          "strike": 131.0,
+          "vol": 55759,
+          "oi": 4551,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -616,37 +560,18 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 3943080.0,
-          "cust_buy_score": 0.65,
-          "delta": -0.223,
-          "is_box": false
-        },
-        {
-          "option": "NVDA261209P00127000",
-          "exp": "2026-12-09",
-          "type": "P",
-          "strike": 127.0,
-          "vol": 19848,
-          "oi": 2351,
-          "score": 80,
-          "rank": "A",
-          "reasons": [
-            "+10 大口",
-            "+10 方向鮮明",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 3284844.0,
+          "premium_usd": 5464382.0,
           "cust_buy_score": -0.65,
-          "delta": -0.312,
+          "delta": -0.419,
           "is_box": false
         },
         {
-          "option": "NVDA261209C00129000",
+          "option": "NVDA261209C00133000",
           "exp": "2026-12-09",
           "type": "C",
-          "strike": 129.0,
-          "vol": 11024,
-          "oi": 988,
+          "strike": 133.0,
+          "vol": 116460,
+          "oi": 4987,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -654,18 +579,18 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 3527680.0,
+          "premium_usd": 18575370.0,
           "cust_buy_score": 0.65,
-          "delta": 0.583,
+          "delta": 0.553,
           "is_box": false
         },
         {
-          "option": "NVDA261209P00129000",
+          "option": "NVDA261209P00133000",
           "exp": "2026-12-09",
           "type": "P",
-          "strike": 129.0,
-          "vol": 47007,
-          "oi": 2529,
+          "strike": 133.0,
+          "vol": 36332,
+          "oi": 5917,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -673,18 +598,18 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 11328687.0,
-          "cust_buy_score": -0.65,
-          "delta": -0.418,
+          "premium_usd": 6376266.0,
+          "cust_buy_score": 0.65,
+          "delta": -0.447,
           "is_box": false
         },
         {
-          "option": "NVDA261209C00130000",
+          "option": "NVDA261209C00134000",
           "exp": "2026-12-09",
           "type": "C",
-          "strike": 130.0,
-          "vol": 52600,
-          "oi": 9246,
+          "strike": 134.0,
+          "vol": 81778,
+          "oi": 5427,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -692,9 +617,28 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 14149400.0,
+          "premium_usd": 10140472.0,
           "cust_buy_score": -0.65,
-          "delta": 0.525,
+          "delta": 0.54,
+          "is_box": false
+        },
+        {
+          "option": "NVDA261209C00135000",
+          "exp": "2026-12-09",
+          "type": "C",
+          "strike": 135.0,
+          "vol": 172222,
+          "oi": 13514,
+          "score": 80,
+          "rank": "A",
+          "reasons": [
+            "+10 大口",
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 15155536.0,
+          "cust_buy_score": 0.65,
+          "delta": 0.529,
           "is_box": false
         }
       ],
@@ -703,28 +647,28 @@
       "verdict": "ブレイク/スクイーズ待ち",
       "direction": "上",
       "rnd_method": "BL_SPLINE",
-      "rnd_p16": 125.38,
-      "rnd_median": 132.12,
-      "rnd_p84": 135.65,
-      "prob_below_put_wall_pct": 11.23,
-      "prob_in_range_pct": 78.13,
-      "prob_above_call_wall_pct": 10.64,
+      "rnd_p16": 131.42,
+      "rnd_median": 134.06,
+      "rnd_p84": 134.74,
+      "prob_below_put_wall_pct": 3.58,
+      "prob_in_range_pct": 89.87,
+      "prob_above_call_wall_pct": 6.56,
       "prob_total_pct": 100.0
     },
     {
       "ticker": "ANT",
-      "spot": 115.43,
-      "gamma_flip": 102.36,
+      "spot": 119.72,
+      "gamma_flip": 102.28,
       "regime": "POSITIVE_GEX",
-      "net_gex_m": 70.905,
-      "adj_gex_m": 64.38,
-      "net_dex_m": 8622.427,
-      "net_vex_m": 35.203,
-      "net_cex_m": -82.541,
+      "net_gex_m": 102.323,
+      "adj_gex_m": 92.188,
+      "net_dex_m": 9944.952,
+      "net_vex_m": 38.372,
+      "net_cex_m": -81.09,
       "gex_sign_divergence": false,
       "buckets": {
         "ultra_short_0_3d": {
-          "net_gex_m": 12.666,
+          "net_gex_m": 26.279,
           "call_wall": 115.0,
           "put_wall": 101.0,
           "top_exp": "2026-12-11"
@@ -736,34 +680,34 @@
           "top_exp": null
         },
         "monthly_8_35d": {
-          "net_gex_m": 25.207,
+          "net_gex_m": 30.561,
           "call_wall": 120.0,
           "put_wall": 100.0,
           "top_exp": "2026-12-18"
         },
         "far_36d_plus": {
-          "net_gex_m": 33.031,
+          "net_gex_m": 45.483,
           "call_wall": 125.0,
           "put_wall": 100.0,
           "top_exp": "2027-01-15"
         }
       },
-      "swing_call_wall": 115.0,
-      "swing_put_wall": 101.0,
-      "primary_target_exp": "2026-12-18",
-      "skew_25d_pct": 4.18,
-      "term_ratio": 1.303,
+      "swing_call_wall": 125.0,
+      "swing_put_wall": 100.0,
+      "primary_target_exp": "2026-12-11",
+      "skew_25d_pct": 1.2,
+      "term_ratio": 1.337,
       "term_note": "イベント前・パニック警戒（バックワーデーション）",
-      "short_vol_ratio_pct": 52.01,
+      "short_vol_ratio_pct": 55.51,
       "squeeze_risk": false,
       "flows": [
         {
-          "option": "ANT261211C00115000",
+          "option": "ANT261211C00118000",
           "exp": "2026-12-11",
           "type": "C",
-          "strike": 115.0,
-          "vol": 18628,
-          "oi": 22774,
+          "strike": 118.0,
+          "vol": 10606,
+          "oi": 1514,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -771,18 +715,18 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 9872840.0,
+          "premium_usd": 4136340.0,
           "cust_buy_score": -0.65,
-          "delta": 0.536,
+          "delta": 0.594,
           "is_box": false
         },
         {
-          "option": "ANT261211P00115000",
+          "option": "ANT261211P00120000",
           "exp": "2026-12-11",
           "type": "P",
-          "strike": 115.0,
-          "vol": 24450,
-          "oi": 4260,
+          "strike": 120.0,
+          "vol": 36940,
+          "oi": 7614,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -790,28 +734,9 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 8679750.0,
-          "cust_buy_score": -0.65,
-          "delta": -0.464,
-          "is_box": false
-        },
-        {
-          "option": "ANT261211C00125000",
-          "exp": "2026-12-11",
-          "type": "C",
-          "strike": 125.0,
-          "vol": 33643,
-          "oi": 12085,
-          "score": 80,
-          "rank": "A",
-          "reasons": [
-            "+10 大口",
-            "+10 方向鮮明",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 5214665.0,
+          "premium_usd": 15514800.0,
           "cust_buy_score": 0.65,
-          "delta": 0.161,
+          "delta": -0.496,
           "is_box": false
         },
         {
@@ -819,8 +744,8 @@
           "exp": "2026-12-18",
           "type": "C",
           "strike": 120.0,
-          "vol": 7687,
-          "oi": 27229,
+          "vol": 8458,
+          "oi": 29149,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -828,18 +753,18 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 4343155.0,
-          "cust_buy_score": 0.65,
-          "delta": 0.424,
+          "premium_usd": 4990220.0,
+          "cust_buy_score": -0.65,
+          "delta": 0.523,
           "is_box": false
         },
         {
-          "option": "ANT261231C00135000",
-          "exp": "2026-12-31",
+          "option": "ANT261218C00125000",
+          "exp": "2026-12-18",
           "type": "C",
-          "strike": 135.0,
-          "vol": 10164,
-          "oi": 453,
+          "strike": 125.0,
+          "vol": 8002,
+          "oi": 11459,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -847,9 +772,28 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 3404940.0,
+          "premium_usd": 3160790.0,
           "cust_buy_score": -0.65,
-          "delta": 0.24,
+          "delta": 0.403,
+          "is_box": false
+        },
+        {
+          "option": "ANT270219C00110000",
+          "exp": "2027-02-19",
+          "type": "C",
+          "strike": 110.0,
+          "vol": 1892,
+          "oi": 11988,
+          "score": 80,
+          "rank": "A",
+          "reasons": [
+            "+10 大口",
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 3831300.0,
+          "cust_buy_score": -0.65,
+          "delta": 0.672,
           "is_box": false
         }
       ],
@@ -858,28 +802,28 @@
       "verdict": "押し目/レンジ攻め可",
       "direction": "上",
       "rnd_method": "BL_SPLINE",
-      "rnd_p16": 99.98,
-      "rnd_median": 114.9,
-      "rnd_p84": 130.5,
-      "prob_below_put_wall_pct": 17.73,
-      "prob_in_range_pct": 32.54,
-      "prob_above_call_wall_pct": 49.73,
+      "rnd_p16": 111.84,
+      "rnd_median": 121.38,
+      "rnd_p84": 136.06,
+      "prob_below_put_wall_pct": 3.25,
+      "prob_in_range_pct": 59.44,
+      "prob_above_call_wall_pct": 37.31,
       "prob_total_pct": 100.0
     },
     {
       "ticker": "SNDK",
-      "spot": 88.56,
-      "gamma_flip": 102.45,
+      "spot": 94.15,
+      "gamma_flip": 98.63,
       "regime": "NEGATIVE_GEX",
-      "net_gex_m": -10.836,
-      "adj_gex_m": -13.622,
-      "net_dex_m": 19012.743,
-      "net_vex_m": 35.292,
-      "net_cex_m": -78.238,
+      "net_gex_m": 11.92,
+      "adj_gex_m": 2.137,
+      "net_dex_m": 20770.86,
+      "net_vex_m": 43.185,
+      "net_cex_m": -104.591,
       "gex_sign_divergence": false,
       "buckets": {
         "ultra_short_0_3d": {
-          "net_gex_m": -3.118,
+          "net_gex_m": 6.108,
           "call_wall": 95.0,
           "put_wall": 80.0,
           "top_exp": "2026-12-11"
@@ -891,14 +835,14 @@
           "top_exp": null
         },
         "monthly_8_35d": {
-          "net_gex_m": -6.432,
+          "net_gex_m": -2.972,
           "call_wall": 100.0,
           "put_wall": 75.0,
           "top_exp": "2026-12-18"
         },
         "far_36d_plus": {
-          "net_gex_m": -1.286,
-          "call_wall": 105.0,
+          "net_gex_m": 8.784,
+          "call_wall": 110.0,
           "put_wall": 87.5,
           "top_exp": "2027-01-15"
         }
@@ -906,10 +850,10 @@
       "swing_call_wall": 100.0,
       "swing_put_wall": 75.0,
       "primary_target_exp": "2026-12-18",
-      "skew_25d_pct": 7.3,
-      "term_ratio": 1.394,
+      "skew_25d_pct": 5.67,
+      "term_ratio": 1.514,
       "term_note": "イベント前・パニック警戒（バックワーデーション）",
-      "short_vol_ratio_pct": 31.88,
+      "short_vol_ratio_pct": 37.41,
       "squeeze_risk": false,
       "flows": [
         {
@@ -917,8 +861,8 @@
           "exp": "2026-12-11",
           "type": "C",
           "strike": 90.0,
-          "vol": 10218,
-          "oi": 3781,
+          "vol": 16364,
+          "oi": 6304,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -926,18 +870,37 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 4649190.0,
-          "cust_buy_score": -0.65,
-          "delta": 0.462,
+          "premium_usd": 10472960.0,
+          "cust_buy_score": -0.52,
+          "delta": 0.669,
           "is_box": false
         },
         {
-          "option": "SNDK261218C00090000",
+          "option": "SNDK261211C00095000",
+          "exp": "2026-12-11",
+          "type": "C",
+          "strike": 95.0,
+          "vol": 16690,
+          "oi": 10612,
+          "score": 80,
+          "rank": "A",
+          "reasons": [
+            "+10 大口",
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 6342200.0,
+          "cust_buy_score": 0.52,
+          "delta": 0.495,
+          "is_box": false
+        },
+        {
+          "option": "SNDK261218P00100000",
           "exp": "2026-12-18",
-          "type": "C",
-          "strike": 90.0,
-          "vol": 4505,
-          "oi": 6319,
+          "type": "P",
+          "strike": 100.0,
+          "vol": 4525,
+          "oi": 8391,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -945,18 +908,18 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 3311175.0,
-          "cust_buy_score": -0.65,
-          "delta": 0.508,
+          "premium_usd": 5249000.0,
+          "cust_buy_score": 0.65,
+          "delta": -0.573,
           "is_box": false
         },
         {
-          "option": "SNDK270319P00090000",
-          "exp": "2027-03-19",
+          "option": "SNDK270115P00080000",
+          "exp": "2027-01-15",
           "type": "P",
-          "strike": 90.0,
-          "vol": 2147,
-          "oi": 2523,
+          "strike": 80.0,
+          "vol": 5213,
+          "oi": 12839,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -964,45 +927,27 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 3682105.0,
-          "cust_buy_score": 0.464,
-          "delta": -0.406,
+          "premium_usd": 3232060.0,
+          "cust_buy_score": 0.65,
+          "delta": -0.256,
           "is_box": false
         },
         {
-          "option": "SNDK261211C00087000",
+          "option": "SNDK261211C00093750",
           "exp": "2026-12-11",
           "type": "C",
-          "strike": 87.0,
-          "vol": 1947,
-          "oi": 615,
+          "strike": 93.75,
+          "vol": 2794,
+          "oi": 484,
           "score": 70,
           "rank": "A",
           "reasons": [
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 1197405.0,
-          "cust_buy_score": -0.65,
-          "delta": 0.587,
-          "is_box": false
-        },
-        {
-          "option": "SNDK261211P00087000",
-          "exp": "2026-12-11",
-          "type": "P",
-          "strike": 87.0,
-          "vol": 4734,
-          "oi": 798,
-          "score": 70,
-          "rank": "A",
-          "reasons": [
-            "+10 方向鮮明",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 1609560.0,
-          "cust_buy_score": 0.455,
-          "delta": -0.413,
+          "premium_usd": 1215390.0,
+          "cust_buy_score": 0.65,
+          "delta": 0.539,
           "is_box": false
         }
       ],
@@ -1011,29 +956,184 @@
       "verdict": "ブレイク/スクイーズ待ち",
       "direction": "上",
       "rnd_method": "BL_SPLINE",
-      "rnd_p16": 72.73,
-      "rnd_median": 87.5,
-      "rnd_p84": 102.9,
-      "prob_below_put_wall_pct": 20.35,
-      "prob_in_range_pct": 58.56,
-      "prob_above_call_wall_pct": 21.09,
+      "rnd_p16": 69.45,
+      "rnd_median": 90.15,
+      "rnd_p84": 113.93,
+      "prob_below_put_wall_pct": 21.57,
+      "prob_in_range_pct": 46.91,
+      "prob_above_call_wall_pct": 31.51,
+      "prob_total_pct": 100.0
+    },
+    {
+      "ticker": "QQQ",
+      "spot": 655.0,
+      "gamma_flip": 665.55,
+      "regime": "NEGATIVE_GEX",
+      "net_gex_m": -2688.47,
+      "adj_gex_m": -2579.05,
+      "net_dex_m": 223680.737,
+      "net_vex_m": 2939.142,
+      "net_cex_m": -3276.977,
+      "gex_sign_divergence": false,
+      "buckets": {
+        "ultra_short_0_3d": {
+          "net_gex_m": -226.802,
+          "call_wall": 670.0,
+          "put_wall": 637.0,
+          "top_exp": "2026-12-11"
+        },
+        "weekly_4_7d": {
+          "net_gex_m": 26.239,
+          "call_wall": 680.0,
+          "put_wall": 640.0,
+          "top_exp": "2026-12-14"
+        },
+        "monthly_8_35d": {
+          "net_gex_m": -861.781,
+          "call_wall": 700.0,
+          "put_wall": 635.0,
+          "top_exp": "2026-12-18"
+        },
+        "far_36d_plus": {
+          "net_gex_m": -1626.125,
+          "call_wall": 695.0,
+          "put_wall": 650.0,
+          "top_exp": "2027-01-15"
+        }
+      },
+      "swing_call_wall": 680.0,
+      "swing_put_wall": 635.0,
+      "primary_target_exp": "2026-12-18",
+      "skew_25d_pct": 6.59,
+      "term_ratio": 4.658,
+      "term_note": "イベント前・パニック警戒（バックワーデーション）",
+      "short_vol_ratio_pct": 50.62,
+      "squeeze_risk": true,
+      "flows": [
+        {
+          "option": "QQQ261210P00645000",
+          "exp": "2026-12-10",
+          "type": "P",
+          "strike": 645.0,
+          "vol": 22009,
+          "oi": 2583,
+          "score": 80,
+          "rank": "A",
+          "reasons": [
+            "+10 大口",
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 6448637.0,
+          "cust_buy_score": -0.627,
+          "delta": -0.254,
+          "is_box": false
+        },
+        {
+          "option": "QQQ261210C00653000",
+          "exp": "2026-12-10",
+          "type": "C",
+          "strike": 653.0,
+          "vol": 15167,
+          "oi": 337,
+          "score": 80,
+          "rank": "A",
+          "reasons": [
+            "+10 大口",
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 8341850.0,
+          "cust_buy_score": 0.65,
+          "delta": 0.562,
+          "is_box": false
+        },
+        {
+          "option": "QQQ261210C00665000",
+          "exp": "2026-12-10",
+          "type": "C",
+          "strike": 665.0,
+          "vol": 25498,
+          "oi": 3834,
+          "score": 80,
+          "rank": "A",
+          "reasons": [
+            "+10 大口",
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 3301991.0,
+          "cust_buy_score": -0.65,
+          "delta": 0.226,
+          "is_box": false
+        },
+        {
+          "option": "QQQ261218P00635000",
+          "exp": "2026-12-18",
+          "type": "P",
+          "strike": 635.0,
+          "vol": 6317,
+          "oi": 72557,
+          "score": 80,
+          "rank": "A",
+          "reasons": [
+            "+10 大口",
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 4342937.5,
+          "cust_buy_score": -0.501,
+          "delta": -0.269,
+          "is_box": false
+        },
+        {
+          "option": "QQQ261218P00650000",
+          "exp": "2026-12-18",
+          "type": "P",
+          "strike": 650.0,
+          "vol": 23307,
+          "oi": 62760,
+          "score": 80,
+          "rank": "A",
+          "reasons": [
+            "+10 大口",
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 27269190.0,
+          "cust_buy_score": -0.506,
+          "delta": -0.421,
+          "is_box": false
+        }
+      ],
+      "ticker_conviction_score": 90,
+      "ticker_rank": "S",
+      "verdict": "ブレイク/スクイーズ待ち",
+      "direction": "上",
+      "rnd_method": "BL_SPLINE",
+      "rnd_p16": 627.84,
+      "rnd_median": 653.48,
+      "rnd_p84": 673.52,
+      "prob_below_put_wall_pct": 18.56,
+      "prob_in_range_pct": 69.98,
+      "prob_above_call_wall_pct": 11.46,
       "prob_total_pct": 100.0
     },
     {
       "ticker": "BE",
-      "spot": 186.26,
-      "gamma_flip": 224.52,
+      "spot": 197.36,
+      "gamma_flip": 212.07,
       "regime": "NEGATIVE_GEX",
-      "net_gex_m": -11.977,
-      "adj_gex_m": -12.936,
-      "net_dex_m": 6162.499,
-      "net_vex_m": 17.055,
-      "net_cex_m": -23.742,
+      "net_gex_m": 1.79,
+      "adj_gex_m": 0.053,
+      "net_dex_m": 6340.329,
+      "net_vex_m": 20.073,
+      "net_cex_m": -39.627,
       "gex_sign_divergence": false,
       "buckets": {
         "ultra_short_0_3d": {
-          "net_gex_m": -3.302,
-          "call_wall": 202.5,
+          "net_gex_m": 1.891,
+          "call_wall": 230.0,
           "put_wall": 175.0,
           "top_exp": "2026-12-11"
         },
@@ -1044,13 +1144,13 @@
           "top_exp": null
         },
         "monthly_8_35d": {
-          "net_gex_m": -5.914,
+          "net_gex_m": -1.426,
           "call_wall": 220.0,
           "put_wall": 175.0,
           "top_exp": "2026-12-18"
         },
         "far_36d_plus": {
-          "net_gex_m": -2.761,
+          "net_gex_m": 1.326,
           "call_wall": 300.0,
           "put_wall": 150.0,
           "top_exp": "2027-01-15"
@@ -1059,19 +1159,19 @@
       "swing_call_wall": 220.0,
       "swing_put_wall": 175.0,
       "primary_target_exp": "2026-12-18",
-      "skew_25d_pct": 9.49,
-      "term_ratio": 1.368,
+      "skew_25d_pct": 7.4,
+      "term_ratio": 1.421,
       "term_note": "イベント前・パニック警戒（バックワーデーション）",
-      "short_vol_ratio_pct": 56.49,
+      "short_vol_ratio_pct": 60.65,
       "squeeze_risk": true,
       "flows": [
         {
-          "option": "BE270917P00175000",
-          "exp": "2027-09-17",
-          "type": "P",
-          "strike": 175.0,
-          "vol": 1508,
-          "oi": 1876,
+          "option": "BE290119C00300000",
+          "exp": "2029-01-19",
+          "type": "C",
+          "strike": 300.0,
+          "vol": 579,
+          "oi": 298,
           "score": 80,
           "rank": "A",
           "reasons": [
@@ -1079,232 +1179,81 @@
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 6661590.0,
-          "cust_buy_score": 0.65,
-          "delta": -0.306,
+          "premium_usd": 3912592.5,
+          "cust_buy_score": -0.526,
+          "delta": 0.62,
           "is_box": false
         },
         {
-          "option": "BE261211C00180000",
+          "option": "BE261211C00187500",
           "exp": "2026-12-11",
           "type": "C",
-          "strike": 180.0,
-          "vol": 707,
-          "oi": 481,
+          "strike": 187.5,
+          "vol": 717,
+          "oi": 291,
           "score": 70,
           "rank": "A",
           "reasons": [
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 963287.5,
-          "cust_buy_score": 0.65,
-          "delta": 0.66,
-          "is_box": false
-        },
-        {
-          "option": "BE261211C00182500",
-          "exp": "2026-12-11",
-          "type": "C",
-          "strike": 182.5,
-          "vol": 627,
-          "oi": 211,
-          "score": 70,
-          "rank": "A",
-          "reasons": [
-            "+10 方向鮮明",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 753967.5,
-          "cust_buy_score": 0.65,
-          "delta": 0.606,
-          "is_box": false
-        },
-        {
-          "option": "BE261211C00185000",
-          "exp": "2026-12-11",
-          "type": "C",
-          "strike": 185.0,
-          "vol": 1696,
-          "oi": 522,
-          "score": 70,
-          "rank": "A",
-          "reasons": [
-            "+10 方向鮮明",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 1776560.0,
-          "cust_buy_score": 0.65,
-          "delta": 0.549,
-          "is_box": false
-        },
-        {
-          "option": "BE261211P00185000",
-          "exp": "2026-12-11",
-          "type": "P",
-          "strike": 185.0,
-          "vol": 1331,
-          "oi": 865,
-          "score": 70,
-          "rank": "A",
-          "reasons": [
-            "+10 方向鮮明",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 895097.5,
+          "premium_usd": 783322.5,
           "cust_buy_score": -0.65,
-          "delta": -0.451,
+          "delta": 0.717,
           "is_box": false
-        }
-      ],
-      "ticker_conviction_score": 90,
-      "ticker_rank": "S",
-      "verdict": "ブレイク/スクイーズ待ち",
-      "direction": "上",
-      "rnd_method": "BL_SPLINE",
-      "rnd_p16": 157.81,
-      "rnd_median": 185.99,
-      "rnd_p84": 214.51,
-      "prob_below_put_wall_pct": 35.03,
-      "prob_in_range_pct": 53.28,
-      "prob_above_call_wall_pct": 11.69,
-      "prob_total_pct": 100.0
-    },
-    {
-      "ticker": "SMH",
-      "spot": 424.2,
-      "gamma_flip": 502.52,
-      "regime": "NEGATIVE_GEX",
-      "net_gex_m": -318.448,
-      "adj_gex_m": -318.201,
-      "net_dex_m": 23956.531,
-      "net_vex_m": 68.81,
-      "net_cex_m": -219.771,
-      "gex_sign_divergence": false,
-      "buckets": {
-        "ultra_short_0_3d": {
-          "net_gex_m": -44.709,
-          "call_wall": 450.0,
-          "put_wall": 420.0,
-          "top_exp": "2026-12-11"
         },
-        "weekly_4_7d": {
-          "net_gex_m": -4.887,
-          "call_wall": 500.0,
-          "put_wall": 385.0,
-          "top_exp": "2026-12-14"
-        },
-        "monthly_8_35d": {
-          "net_gex_m": -91.011,
-          "call_wall": 475.0,
-          "put_wall": 400.0,
-          "top_exp": "2026-12-18"
-        },
-        "far_36d_plus": {
-          "net_gex_m": -177.841,
-          "call_wall": 570.0,
-          "put_wall": 400.0,
-          "top_exp": "2027-01-15"
-        }
-      },
-      "swing_call_wall": 445.0,
-      "swing_put_wall": 420.0,
-      "primary_target_exp": "2026-12-18",
-      "skew_25d_pct": 12.16,
-      "term_ratio": 1.723,
-      "term_note": "イベント前・パニック警戒（バックワーデーション）",
-      "short_vol_ratio_pct": 64.01,
-      "squeeze_risk": true,
-      "flows": [
         {
-          "option": "SMH261218P00430000",
-          "exp": "2026-12-18",
-          "type": "P",
-          "strike": 430.0,
-          "vol": 2274,
-          "oi": 5932,
-          "score": 80,
+          "option": "BE261211C00190000",
+          "exp": "2026-12-11",
+          "type": "C",
+          "strike": 190.0,
+          "vol": 1903,
+          "oi": 791,
+          "score": 70,
           "rank": "A",
           "reasons": [
-            "+10 大口",
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 4803825.0,
-          "cust_buy_score": 0.532,
-          "delta": -0.527,
+          "premium_usd": 1793577.5,
+          "cust_buy_score": -0.65,
+          "delta": 0.67,
           "is_box": false
         },
         {
-          "option": "SMH261211P00435000",
+          "option": "BE261211C00195000",
+          "exp": "2026-12-11",
+          "type": "C",
+          "strike": 195.0,
+          "vol": 1968,
+          "oi": 1026,
+          "score": 70,
+          "rank": "A",
+          "reasons": [
+            "+10 方向鮮明",
+            "-5 初回未検証"
+          ],
+          "premium_usd": 1343160.0,
+          "cust_buy_score": -0.65,
+          "delta": 0.57,
+          "is_box": false
+        },
+        {
+          "option": "BE261211P00195000",
           "exp": "2026-12-11",
           "type": "P",
-          "strike": 435.0,
-          "vol": 2494,
-          "oi": 381,
-          "score": 70,
-          "rank": "A",
-          "reasons": [
-            "+10 大口",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 4676250.0,
-          "cust_buy_score": -0.225,
-          "delta": -0.65,
-          "is_box": false
-        },
-        {
-          "option": "SMH261218P00440000",
-          "exp": "2026-12-18",
-          "type": "P",
-          "strike": 440.0,
-          "vol": 1275,
-          "oi": 6087,
-          "score": 70,
-          "rank": "A",
-          "reasons": [
-            "+10 大口",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 3397875.0,
-          "cust_buy_score": 0.203,
-          "delta": -0.622,
-          "is_box": false
-        },
-        {
-          "option": "SMH261231C00380000",
-          "exp": "2026-12-31",
-          "type": "C",
-          "strike": 380.0,
-          "vol": 124,
-          "oi": 5,
+          "strike": 195.0,
+          "vol": 1462,
+          "oi": 956,
           "score": 70,
           "rank": "A",
           "reasons": [
             "+10 方向鮮明",
             "-5 初回未検証"
           ],
-          "premium_usd": 655650.0,
+          "premium_usd": 1195185.0,
           "cust_buy_score": 0.65,
-          "delta": 0.79,
-          "is_box": false
-        },
-        {
-          "option": "SMH270115P00400000",
-          "exp": "2027-01-15",
-          "type": "P",
-          "strike": 400.0,
-          "vol": 1231,
-          "oi": 47145,
-          "score": 70,
-          "rank": "A",
-          "reasons": [
-            "+10 方向鮮明",
-            "-5 初回未検証"
-          ],
-          "premium_usd": 2385062.5,
-          "cust_buy_score": -0.539,
-          "delta": -0.33,
+          "delta": -0.43,
           "is_box": false
         }
       ],
@@ -1313,18 +1262,18 @@
       "verdict": "ブレイク/スクイーズ待ち",
       "direction": "上",
       "rnd_method": "BL_SPLINE",
-      "rnd_p16": 284.69,
-      "rnd_median": 285.79,
-      "rnd_p84": 288.3,
-      "prob_below_put_wall_pct": 97.13,
-      "prob_in_range_pct": 1.01,
-      "prob_above_call_wall_pct": 1.86,
+      "rnd_p16": 137.78,
+      "rnd_median": 182.78,
+      "rnd_p84": 219.47,
+      "prob_below_put_wall_pct": 43.51,
+      "prob_in_range_pct": 40.88,
+      "prob_above_call_wall_pct": 15.61,
       "prob_total_pct": 100.0
     }
   ],
   "promoted": [
-    "BE",
-    "SMH"
+    "QQQ",
+    "BE"
   ],
   "macro": {
     "hy_oas": null,
